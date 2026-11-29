@@ -28,7 +28,7 @@
       <option value="6">🟢 Zadatak 6: Obim trougla</option>
       <option value="7">🟢 Zadatak 7: Mjerenje dužine</option>
       <option value="8">🟢 Zadatak 8: Aritmetička sredina</option>
-      <option value="9">🟢 Zadatak 9: Država i glavni grad</option>
+      <option value="9">🟢 Zadatak 9: Broj knjiga</option>
       <option value="10">🟢 Zadatak 10: Suprotan broj</option>
       <option value="11">🟢 Zadatak 11: Broj veći od deset</option>
       <option value="12">🟢 Zadatak 12: Jednaki brojevi</option>
@@ -39,7 +39,7 @@
       <option value="17">🟠 Zadatak 17: Vrsta ugla</option>
       <option value="18">🟠 Zadatak 18: Treći ugao trougla</option>
       <option value="19">🟠 Zadatak 19: Gustina tijela</option>
-      <option value="20">🟠 Zadatak 20: Poređenje racionalnih brojeva</option>
+      <option value="20">🟠 Zadatak 20: Poređenje cijelih brojeva</option>
       <option value="21">🟠 Zadatak 21: Mjerenje mase</option>
       <option value="22">🟠 Zadatak 22: Tačka na brojevnoj pravoj</option>
       <option value="23">🟠 Zadatak 23: Djeljivost broja</option>
@@ -54,7 +54,7 @@
     </select>
   </div>
 
-  <p class="small text-muted mb-2">Zadane vrijednosti spremi direktno u varijable. Zadatke riješi bez naredbe <code>cin</code> i bez petlji.</p>
+  <p class="small text-muted mb-2">Zadane brojeve spremi direktno u varijable tipa <code>int</code>. Zadatke riješi bez naredbe <code>cin</code> i bez petlji.</p>
 
   <div id="exerciseDescription" class="alert alert-info" style="white-space: pre-line;">
     Odaberi zadatak kako bi pročitao opis zadatka.
@@ -91,15 +91,15 @@ const exercises = {
     "difficulty": "easy"
   },
   "7": {
-    "description": "Dužina stola iznosi 125 cm. Izrazi tu dužinu u metrima i ispiši rezultat. Koristi tip podatka koji omogućava zapis decimalnih brojeva.",
+    "description": "Dužina učionice iznosi 600 cm. Spremi dužinu u varijablu, izrazi je u metrima i ispiši rezultat.",
     "difficulty": "easy"
   },
   "8": {
-    "description": "Izmjerene temperature zraka su 8.5 °C, 12.0 °C i 10.5 °C. Izračunaj i ispiši njihovu aritmetičku sredinu.",
+    "description": "Izmjerene temperature zraka su 8 °C, 12 °C i 10 °C. Izračunaj i ispiši njihovu aritmetičku sredinu.",
     "difficulty": "easy"
   },
   "9": {
-    "description": "U dvije string varijable spremi „Bosna i Hercegovina“ i „Sarajevo“. Ispiši naziv države i glavnog grada odvojene crticom, koristeći vrijednosti varijabli.",
+    "description": "U školskoj biblioteci nalazi se 7 polica sa po 24 knjige. Izračunaj i ispiši ukupan broj knjiga.",
     "difficulty": "easy"
   },
   "10": {
@@ -139,15 +139,15 @@ const exercises = {
     "difficulty": "medium"
   },
   "19": {
-    "description": "Tijelo ima masu 270 g i zapreminu 100 cm³. Izračunaj i ispiši gustinu. Ako je gustina veća od gustine vode (1 g/cm³), ispiši „Veća gustina od vode“, a inače „Gustina nije veća od gustine vode“.",
+    "description": "Tijelo ima masu 300 g i zapreminu 100 cm³. Izračunaj i ispiši gustinu. Ako je gustina veća od gustine vode (1 g/cm³), ispiši „Veća gustina od vode“, a inače „Gustina nije veća od gustine vode“.",
     "difficulty": "medium"
   },
   "20": {
-    "description": "Zadani su a = −2.5 i b = −1.8. Ispiši veći broj, a ako su jednaki, ispiši „Brojevi su jednaki“. Provjeri i za a = 3.2 i b = 3.2.",
+    "description": "Zadani su cijeli brojevi a = −25 i b = −18. Ispiši veći broj, a ako su jednaki, ispiši „Brojevi su jednaki“. Provjeri i za a = 32 i b = 32.",
     "difficulty": "medium"
   },
   "21": {
-    "description": "Jedan predmet ima masu 0.75 kg, a drugi 680 g. Izrazi obje mase u gramima, ispiši ih i odredi koji je predmet teži ili da li su jednake mase.",
+    "description": "Jedan predmet ima masu 2 kg, a drugi 1800 g. Izrazi obje mase u gramima, ispiši ih i odredi koji je predmet teži ili da li su jednake mase.",
     "difficulty": "medium"
   },
   "22": {
@@ -179,11 +179,11 @@ const exercises = {
     "difficulty": "hard"
   },
   "29": {
-    "description": "Zadana je jednačina a · x + b = 0, pri čemu je a = 4 i b = −10. Ako je a različito od nule, izračunaj i ispiši rješenje. Ako je a = 0, odredi da li jednačina ima beskonačno mnogo rješenja ili nema rješenja. Provjeri i za a = 0 uz b = 0 i b = 5.",
+    "description": "Zadana je jednačina a · x + b = 0, pri čemu je a = 4 i b = −12. Ako je a različito od nule, izračunaj i ispiši rješenje. Ako je a = 0, odredi da li jednačina ima beskonačno mnogo rješenja ili nema rješenja. Provjeri i za a = 0 uz b = 0 i b = 5.",
     "difficulty": "hard"
   },
   "30": {
-    "description": "Prvo tijelo ima masu 180 g i zapreminu 60 cm³, a drugo masu 0.5 kg i zapreminu 250 cm³. Izrazi mase u gramima, izračunaj i ispiši obje gustine, zatim odredi koje tijelo ima veću gustinu ili jesu li gustine jednake.",
+    "description": "Prvo tijelo ima masu 180 g i zapreminu 60 cm³, a drugo masu 1 kg i zapreminu 250 cm³. Izrazi mase u gramima, izračunaj i ispiši obje gustine, zatim odredi koje tijelo ima veću gustinu ili jesu li gustine jednake.",
     "difficulty": "hard"
   },
   "31": {
