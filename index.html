@@ -20,37 +20,37 @@
   <div class="mb-3">
     <label for="exerciseSelector" class="form-label">Odaberi zadatak:</label>
     <select id="exerciseSelector" class="form-select" onchange="loadExercise()">
-      <option value="1">🟢 Zadatak 1: Površina pravougaonika</option>
-      <option value="2">🟢 Zadatak 2: Pozitivan broj</option>
-      <option value="3">🟢 Zadatak 3: Bodovi na testu</option>
-      <option value="4">🟠 Zadatak 4: Temperatura zraka</option>
+      <option value="1">🟢 Zadatak 1: Površina igrališta</option>
+      <option value="2">🟢 Zadatak 2: Visina iznad nivoa mora</option>
+      <option value="3">🟢 Zadatak 3: Kvalifikacije</option>
+      <option value="4">🟠 Zadatak 4: Temperatura u stakleniku</option>
       <option value="5">🟢 Zadatak 5: Računanje s cijelim brojevima</option>
       <option value="6">🟢 Zadatak 6: Obim trougla</option>
-      <option value="7">🟢 Zadatak 7: Mjerenje dužine</option>
+      <option value="7">🟢 Zadatak 7: Trajanje putovanja</option>
       <option value="8">🟢 Zadatak 8: Aritmetička sredina</option>
-      <option value="9">🟢 Zadatak 9: Broj knjiga</option>
-      <option value="10">🟢 Zadatak 10: Suprotan broj</option>
-      <option value="11">🟢 Zadatak 11: Broj veći od deset</option>
-      <option value="12">🟢 Zadatak 12: Jednaki brojevi</option>
-      <option value="13">🟢 Zadatak 13: Led i temperatura</option>
-      <option value="14">🟢 Zadatak 14: Paran ili neparan broj</option>
-      <option value="15">🟢 Zadatak 15: Veća visina</option>
-      <option value="16">🟠 Zadatak 16: Apsolutna vrijednost</option>
-      <option value="17">🟠 Zadatak 17: Vrsta ugla</option>
-      <option value="18">🟠 Zadatak 18: Treći ugao trougla</option>
-      <option value="19">🟠 Zadatak 19: Gustina tijela</option>
-      <option value="20">🟠 Zadatak 20: Poređenje cijelih brojeva</option>
-      <option value="21">🟠 Zadatak 21: Mjerenje mase</option>
-      <option value="22">🟠 Zadatak 22: Tačka na brojevnoj pravoj</option>
-      <option value="23">🟠 Zadatak 23: Djeljivost broja</option>
-      <option value="24">🟠 Zadatak 24: Vrsta trougla prema stranicama</option>
-      <option value="25">🟠 Zadatak 25: Godišnje doba</option>
-      <option value="26">🔴 Zadatak 26: Poređenje razlomaka</option>
-      <option value="27">🔴 Zadatak 27: Postojanje trougla</option>
-      <option value="28">🔴 Zadatak 28: Položaj tačke u koordinatnom sistemu</option>
-      <option value="29">🔴 Zadatak 29: Linearne jednačine</option>
-      <option value="30">🔴 Zadatak 30: Poređenje gustina</option>
-      <option value="31">🔴 Zadatak 31: Vrsta trougla prema uglovima</option>
+      <option value="9">🟢 Zadatak 9: Kupovina pribora</option>
+      <option value="10">🟠 Zadatak 10: Pređeni put</option>
+      <option value="11">🟢 Zadatak 11: Različite mase</option>
+      <option value="12">🟢 Zadatak 12: Punjenje baterije</option>
+      <option value="13">🟢 Zadatak 13: Hlađenje vode</option>
+      <option value="14">🟢 Zadatak 14: Ograničenje brzine</option>
+      <option value="15">🟠 Zadatak 15: Prikupljanje papira</option>
+      <option value="16">🟢 Zadatak 16: Dovoljno prostora</option>
+      <option value="17">🟢 Zadatak 17: Poređenje dužina</option>
+      <option value="18">🟠 Zadatak 18: Obim kvadrata</option>
+      <option value="19">🟠 Zadatak 19: Zadatak iz matematike</option>
+      <option value="20">🟠 Zadatak 20: Zaliha vode</option>
+      <option value="21">🟢 Zadatak 21: Promjena temperature</option>
+      <option value="22">🟢 Zadatak 22: Trajanje treninga</option>
+      <option value="23">🟠 Zadatak 23: Treći ugao trougla</option>
+      <option value="24">🟠 Zadatak 24: Poređenje masa</option>
+      <option value="25">🔴 Zadatak 25: Bodovanje kviza</option>
+      <option value="26">🟠 Zadatak 26: Radno vrijeme</option>
+      <option value="27">🟠 Zadatak 27: Slobodni dani</option>
+      <option value="28">🟠 Zadatak 28: Učešće u trci</option>
+      <option value="29">🔴 Zadatak 29: Provjera dimenzija paketa</option>
+      <option value="30">🔴 Zadatak 30: Vrsta trougla prema stranicama</option>
+      <option value="31">🔴 Zadatak 31: Položaj tačke</option>
     </select>
   </div>
 
@@ -66,127 +66,127 @@
 <script>
 const exercises = {
   "1": {
-    "description": "Stranice pravougaonika su a = 8 cm i b = 5 cm. Spremi ih u varijable, izračunaj površinu P = a · b i ispiši rezultat.",
+    "description": "Pravougaono igralište dugo je 12 m i široko 7 m. Izračunaj i ispiši njegovu površinu.",
     "difficulty": "easy"
   },
   "2": {
-    "description": "Postavi x = 7. Samo ako je broj veći od nule, ispiši „Pozitivan broj“. Provjeri rad programa i za x = −3 i x = 0.",
+    "description": "Visina jedne tačke u odnosu na nivo mora iznosi 34 m. Samo ako je vrijednost veća od nule, ispiši „Iznad nivoa mora“.",
     "difficulty": "easy"
   },
   "3": {
-    "description": "Postavi b = 47. Ako je ostvareno najmanje 50 bodova, ispiši „Položio“, a u suprotnom „Nije položio“. Provjeri rad programa i za b = 50.",
+    "description": "Za prolazak u naredni krug takmičenja potrebno je najmanje 60 bodova. Takmičar je ostvario 56 bodova. Ispiši „Prošao“ ili „Nije prošao“.",
     "difficulty": "easy"
   },
   "4": {
-    "description": "Postavi T = 18. Ako je T < 0, ispiši „Veoma hladno“, ako je 0 ≤ T < 15, „Hladno“, ako je 15 ≤ T < 25, „Toplo“, a inače „Vruće“. Provjeri rad programa i za T = −5, 10 i 30.",
+    "description": "Temperatura u stakleniku iznosi 27 °C. Za temperature ispod 10 °C ispiši „Preniska“, od 10 do 19 °C „Niska“, od 20 do 29 °C „Odgovarajuća“, a za 30 °C i više „Previsoka“.",
     "difficulty": "medium"
   },
   "5": {
-    "description": "Zadani su brojevi a = −8 i b = 5. Izračunaj i ispiši njihov zbir, razliku i proizvod.",
+    "description": "Zadani su brojevi a = −9 i b = 3. Izračunaj i ispiši njihov zbir, razliku, proizvod i količnik (a podijeljeno sa b).",
     "difficulty": "easy"
   },
   "6": {
-    "description": "Stranice trougla iznose 6 cm, 8 cm i 10 cm. Spremi dužine u varijable, izračunaj i ispiši obim trougla.",
+    "description": "Stranice trougla iznose 9 cm, 12 cm i 15 cm. Izračunaj i ispiši njegov obim.",
     "difficulty": "easy"
   },
   "7": {
-    "description": "Dužina učionice iznosi 600 cm. Spremi dužinu u varijablu, izrazi je u metrima i ispiši rezultat.",
+    "description": "Putovanje je trajalo 2 sata i 25 minuta. Izračunaj i ispiši ukupno trajanje putovanja u minutama.",
     "difficulty": "easy"
   },
   "8": {
-    "description": "Izmjerene temperature zraka su 8 °C, 12 °C i 10 °C. Izračunaj i ispiši njihovu aritmetičku sredinu.",
+    "description": "Tri učenika ostvarila su 18, 24 i 30 bodova. Izračunaj i ispiši aritmetičku sredinu ostvarenih bodova.",
     "difficulty": "easy"
   },
   "9": {
-    "description": "U školskoj biblioteci nalazi se 7 polica sa po 24 knjige. Izračunaj i ispiši ukupan broj knjiga.",
+    "description": "Za školski pribor na raspolaganju je 40 KM. Kupljeno je pet olovaka po 2 KM i tri bloka po 6 KM. Izračunaj i ispiši preostali iznos novca.",
     "difficulty": "easy"
   },
   "10": {
-    "description": "Postavi a = −12. Izračunaj i ispiši njemu suprotan broj.",
-    "difficulty": "easy"
+    "description": "Biciklista je prva dva sata vozio po 18 km, a treći sat prešao 24 km. Izračunaj i ispiši ukupan pređeni put i prosječnu brzinu u km/h.",
+    "difficulty": "medium"
   },
   "11": {
-    "description": "Postavi x = 14. Samo ako je broj veći od 10, ispiši „Broj je veći od 10“. Provjeri i za x = 8.",
+    "description": "Dvije torbe imaju mase 4 kg i 6 kg. Samo ako im mase nisu jednake, ispiši „Različite mase“.",
     "difficulty": "easy"
   },
   "12": {
-    "description": "Zadani su a = −6 i b = −6. Samo ako su brojevi jednaki, ispiši „Brojevi su jednaki“. Zatim postavi b = 4 i provjeri rezultat.",
+    "description": "Baterija uređaja napunjena je 100%. Samo ako je napunjenost jednaka 100%, ispiši „Baterija je puna“.",
     "difficulty": "easy"
   },
   "13": {
-    "description": "Temperatura zraka iznosi −4 °C. Samo ako je niža od 0 °C, ispiši „Temperatura ispod nule“.",
+    "description": "Temperatura vode iznosi 6 °C. Samo ako je temperatura manja od 10 °C, ispiši „Hladna voda“.",
     "difficulty": "easy"
   },
   "14": {
-    "description": "Postavi n = 17. Odredi i ispiši da li je broj paran ili neparan. Provjeri rad programa i za n = 24.",
+    "description": "Na cesti je brzina ograničena na 50 km/h. Vozilo se kreće brzinom od 64 km/h. Samo ako je ograničenje prekoračeno, izračunaj i ispiši za koliko je km/h prekoračeno.",
     "difficulty": "easy"
   },
   "15": {
-    "description": "Dvije biljke visoke su 24 cm i 31 cm. Ispiši visinu više biljke. Pretpostavlja se da visine nisu jednake.",
-    "difficulty": "easy"
+    "description": "Cilj odjeljenja je prikupiti najmanje 100 kg starog papira. Pet grupa prikupilo je po 23 kg. Ako je cilj ostvaren, ispiši ukupnu prikupljenu količinu.",
+    "difficulty": "medium"
   },
   "16": {
-    "description": "Postavi x = −19. Pomoću grananja odredi apsolutnu vrijednost broja i ispiši je, bez korištenja gotove funkcije za apsolutnu vrijednost. Provjeri i za x = 6.",
-    "difficulty": "medium"
+    "description": "Kutija može sadržavati najviše 30 knjiga. Potrebno je smjestiti 28 knjiga. Ispiši „Sve knjige mogu stati“ ili „Nema dovoljno prostora“.",
+    "difficulty": "easy"
   },
   "17": {
-    "description": "Zadan je ugao od 125°. Odredi da li je ugao oštar, pravi ili tupi. Provjeri rad programa i za uglove od 40° i 90°.",
-    "difficulty": "medium"
+    "description": "Dva štapa duga su 45 cm i 60 cm. Ispiši dužinu kraćeg štapa. Pretpostavlja se da dužine nisu jednake.",
+    "difficulty": "easy"
   },
   "18": {
-    "description": "Dva unutrašnja ugla trougla iznose 35° i 55°. Izračunaj treći ugao, ispiši njegovu vrijednost i odredi da li je oštar, pravi ili tupi.",
+    "description": "Stranica kvadrata iznosi 8 cm. Ako je površina kvadrata veća od 70 cm², ispiši površinu, a u suprotnom obim.",
     "difficulty": "medium"
   },
   "19": {
-    "description": "Tijelo ima masu 300 g i zapreminu 100 cm³. Izračunaj i ispiši gustinu. Ako je gustina veća od gustine vode (1 g/cm³), ispiši „Veća gustina od vode“, a inače „Gustina nije veća od gustine vode“.",
+    "description": "Učenik je riješio jednačinu 4 · x + 3 = 31 i dobio x = 6. Provjeri rješenje računanjem lijeve strane jednačine i ispiši „Tačno rješenje“ ili „Netačno rješenje“.",
     "difficulty": "medium"
   },
   "20": {
-    "description": "Zadani su cijeli brojevi a = −25 i b = −18. Ispiši veći broj, a ako su jednaki, ispiši „Brojevi su jednaki“. Provjeri i za a = 32 i b = 32.",
+    "description": "U spremniku se nalazi 80 litara vode. Za zalijevanje tri vrta potrebno je po 24 litra. Odredi ima li dovoljno vode. Ako ima, ispiši količinu koja će preostati, a u suprotnom količinu koja nedostaje.",
     "difficulty": "medium"
   },
   "21": {
-    "description": "Jedan predmet ima masu 2 kg, a drugi 1800 g. Izrazi obje mase u gramima, ispiši ih i odredi koji je predmet teži ili da li su jednake mase.",
-    "difficulty": "medium"
+    "description": "Ujutro je izmjereno 8 °C, a navečer 5 °C. Izračunaj promjenu temperature (večernja minus jutarnja) i odredi da li je temperatura porasla, ostala ista ili opala.",
+    "difficulty": "easy"
   },
   "22": {
-    "description": "Postavi x = −4. Odredi nalazi li se tačka lijevo od koordinatnog početka, desno od njega ili u koordinatnom početku. Provjeri i za x = 0 i x = 6.",
-    "difficulty": "medium"
+    "description": "Trening traje 75 minuta. Za trajanje do 30 minuta ispiši „Kratak“, za trajanje od 31 do 60 minuta „Srednji“, a za duže trajanje „Dug“.",
+    "difficulty": "easy"
   },
   "23": {
-    "description": "Postavi n = 36. Ispiši da li je broj djeljiv i sa 2 i sa 3, samo sa 2, samo sa 3 ili ni sa jednim od ta dva broja. Provjeri i za n = 14, 15 i 17.",
+    "description": "Dva unutrašnja ugla trougla iznose 42° i 68°. Izračunaj treći ugao i odredi da li je oštar, pravi ili tupi.",
     "difficulty": "medium"
   },
   "24": {
-    "description": "Stranice valjanog trougla iznose 7 cm, 7 cm i 10 cm. Odredi je li trougao jednakostranični, jednakokraki (tačno dvije jednake stranice) ili raznostranični.",
+    "description": "Jedan paket ima masu 3 kg, a drugi 3200 g. Izrazi obje mase u gramima i ispiši masu težeg paketa ili poruku „Jednake mase“.",
     "difficulty": "medium"
   },
   "25": {
-    "description": "Postavi mjesec = 4. Prema meteorološkoj podjeli, zima obuhvata 12, 1 i 2. mjesec, proljeće 3–5, ljeto 6–8, a jesen 9–11. Ispiši odgovarajuće godišnje doba. Pretpostavlja se da je broj mjeseca od 1 do 12.",
-    "difficulty": "medium"
+    "description": "Kviz ima tri dijela. Učenik je ostvario 18, 26 i 23 boda. Izračunaj ukupan broj bodova i odredi nivo uspjeha: 0–29 „Početni“, 30–49 „Osnovni“, 50–69 „Napredni“, 70–90 „Odlični“. Ispiši broj bodova i nivo.",
+    "difficulty": "hard"
   },
   "26": {
-    "description": "Zadani su razlomci −3/4 i −5/6. Spremi brojioce i imenioce u četiri varijable. Pomoću unakrsnog množenja odredi koji je razlomak veći ili jesu li jednaki. Ispiši odgovarajući razlomak ili poruku o jednakosti. Imenioci su pozitivni.",
-    "difficulty": "hard"
+    "description": "Biblioteka je otvorena od 8 do 16 sati, uključujući 8 sati, ali ne i 16 sati. Trenutno je 14 sati. Odredi da li je biblioteka otvorena.",
+    "difficulty": "medium"
   },
   "27": {
-    "description": "Zadane su dužine a = 5 cm, b = 7 cm i c = 13 cm. Provjeri jesu li sve pozitivne i da li zbir svake dvije stranice premašuje treću. Ako trougao postoji, izračunaj i ispiši njegov obim, a inače ispiši „Trougao ne postoji“. Provjeri i za c = 8 cm.",
-    "difficulty": "hard"
+    "description": "Mjeseci su označeni brojevima od 1 do 12. Školski ljetni raspust u ovom zadatku obuhvata juli i august. Za mjesec 8 ispiši „Ljetni raspust“ ili „Nije ljetni raspust“.",
+    "difficulty": "medium"
   },
   "28": {
-    "description": "Zadane su koordinate tačke x = −3 i y = 5. Odredi u kojem se od četiri kvadranta nalazi tačka ili da li pripada x-osi, y-osi ili koordinatnom početku. Provjeri i za (2, −4), (0, 3) i (0, 0).",
-    "difficulty": "hard"
+    "description": "Za učešće u trci potrebno je imati najmanje 12 godina i završiti probnu stazu za najviše 15 minuta. Učenik ima 13 godina i stazu je završio za 16 minuta. Odredi može li učestvovati.",
+    "difficulty": "medium"
   },
   "29": {
-    "description": "Zadana je jednačina a · x + b = 0, pri čemu je a = 4 i b = −12. Ako je a različito od nule, izračunaj i ispiši rješenje. Ako je a = 0, odredi da li jednačina ima beskonačno mnogo rješenja ili nema rješenja. Provjeri i za a = 0 uz b = 0 i b = 5.",
+    "description": "Paket može stati u ormarić samo ako je njegova širina najviše 40 cm i visina najviše 30 cm. Širina paketa iznosi 36 cm, a visina je dvostruko veća od 16 cm. Izračunaj visinu i odredi može li paket stati.",
     "difficulty": "hard"
   },
   "30": {
-    "description": "Prvo tijelo ima masu 180 g i zapreminu 60 cm³, a drugo masu 1 kg i zapreminu 250 cm³. Izrazi mase u gramima, izračunaj i ispiši obje gustine, zatim odredi koje tijelo ima veću gustinu ili jesu li gustine jednake.",
+    "description": "Stranice trougla iznose 8 cm, 11 cm i 8 cm. Odredi da li su sve tri stranice jednake, tačno dvije jednake ili su sve različite. Ispiši odgovarajuću vrstu trougla: jednakostranični, jednakokraki ili raznostranični.",
     "difficulty": "hard"
   },
   "31": {
-    "description": "Dva unutrašnja ugla trougla iznose 25° i 65°. Izračunaj treći ugao. Ako bilo koji ugao nije pozitivan, ispiši „Trougao ne postoji“. U suprotnom odredi da li je trougao oštrougli, pravougli ili tupougli i ispiši vrstu i sva tri ugla. Provjeri i za uglove 30° i 40°, te 100° i 90°.",
+    "description": "Zadane su koordinate tačke x = −4 i y = 6. Odredi nalazi li se tačka u koordinatnom početku, na jednoj od koordinatnih osa ili izvan osa. Ako je izvan osa, odredi njen kvadrant.",
     "difficulty": "hard"
   }
 };
