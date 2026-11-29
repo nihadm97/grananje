@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nauči C++ – 7. razred</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .difficulty-legend { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; font-size: 0.85rem; }
+    .difficulty-legend span { padding: 0.2rem 0.6rem; border-radius: 0.35rem; }
+    .difficulty-easy { color: #14532d; background: #dcfce7; border: 1px solid #15803d; }
+    .difficulty-medium { color: #7c2d12; background: #ffedd5; border: 1px solid #c2410c; }
+    .difficulty-hard { color: #7f1d1d; background: #fee2e2; border: 1px solid #b91c1c; }
+  </style>
+</head>
+<body>
+
+<div class="container mt-3">
+
+  <div class="mb-3">
+    <label for="exerciseSelector" class="form-label">Odaberi zadatak:</label>
+    <select id="exerciseSelector" class="form-select" onchange="loadExercise()">
+      <option value="1">🟢 Zadatak 1: Površina pravougaonika</option>
+      <option value="2">🟢 Zadatak 2: Pozitivan broj</option>
+      <option value="3">🟢 Zadatak 3: Bodovi na testu</option>
+      <option value="4">🟠 Zadatak 4: Temperatura zraka</option>
+      <option value="5">🟢 Zadatak 5: Računanje s cijelim brojevima</option>
+      <option value="6">🟢 Zadatak 6: Obim trougla</option>
+      <option value="7">🟢 Zadatak 7: Mjerenje dužine</option>
+      <option value="8">🟢 Zadatak 8: Aritmetička sredina</option>
+      <option value="9">🟢 Zadatak 9: Država i glavni grad</option>
+      <option value="10">🟢 Zadatak 10: Suprotan broj</option>
+      <option value="11">🟢 Zadatak 11: Broj veći od deset</option>
+      <option value="12">🟢 Zadatak 12: Jednaki brojevi</option>
+      <option value="13">🟢 Zadatak 13: Led i temperatura</option>
+      <option value="14">🟢 Zadatak 14: Paran ili neparan broj</option>
+      <option value="15">🟢 Zadatak 15: Veća visina</option>
+      <option value="16">🟠 Zadatak 16: Apsolutna vrijednost</option>
+      <option value="17">🟠 Zadatak 17: Vrsta ugla</option>
+      <option value="18">🟠 Zadatak 18: Treći ugao trougla</option>
+      <option value="19">🟠 Zadatak 19: Gustina tijela</option>
+      <option value="20">🟠 Zadatak 20: Poređenje racionalnih brojeva</option>
+      <option value="21">🟠 Zadatak 21: Mjerenje mase</option>
+      <option value="22">🟠 Zadatak 22: Tačka na brojevnoj pravoj</option>
+      <option value="23">🟠 Zadatak 23: Djeljivost broja</option>
+      <option value="24">🟠 Zadatak 24: Vrsta trougla prema stranicama</option>
+      <option value="25">🟠 Zadatak 25: Godišnje doba</option>
+      <option value="26">🔴 Zadatak 26: Poređenje razlomaka</option>
+      <option value="27">🔴 Zadatak 27: Postojanje trougla</option>
+      <option value="28">🔴 Zadatak 28: Položaj tačke u koordinatnom sistemu</option>
+      <option value="29">🔴 Zadatak 29: Linearne jednačine</option>
+      <option value="30">🔴 Zadatak 30: Poređenje gustina</option>
+      <option value="31">🔴 Zadatak 31: Vrsta trougla prema uglovima</option>
+    </select>
+  </div>
+
+  <p class="small text-muted mb-2">Zadane vrijednosti spremi direktno u varijable. Zadatke riješi bez naredbe <code>cin</code> i bez petlji.</p>
+
+  <div id="exerciseDescription" class="alert alert-info" style="white-space: pre-line;">
+    Odaberi zadatak kako bi pročitao opis zadatka.
+  </div>
+
+  <iframe src="https://onecompiler.com/cpp" title="C++ online kompajler" width="100%" height="600px"></iframe>
+
+</div>
+
+<script>
+const exercises = {
+  "1": {
+    "description": "Stranice pravougaonika su a = 8 cm i b = 5 cm. Spremi ih u varijable, izračunaj površinu P = a · b i ispiši rezultat.",
+    "difficulty": "easy"
+  },
+  "2": {
+    "description": "Postavi x = 7. Samo ako je broj veći od nule, ispiši „Pozitivan broj“. Provjeri rad programa i za x = −3 i x = 0.",
+    "difficulty": "easy"
+  },
+  "3": {
+    "description": "Postavi b = 47. Ako je ostvareno najmanje 50 bodova, ispiši „Položio“, a u suprotnom „Nije položio“. Provjeri rad programa i za b = 50.",
+    "difficulty": "easy"
+  },
+  "4": {
+    "description": "Postavi T = 18. Ako je T < 0, ispiši „Veoma hladno“, ako je 0 ≤ T < 15, „Hladno“, ako je 15 ≤ T < 25, „Toplo“, a inače „Vruće“. Provjeri rad programa i za T = −5, 10 i 30.",
+    "difficulty": "medium"
+  },
+  "5": {
+    "description": "Zadani su brojevi a = −8 i b = 5. Izračunaj i ispiši njihov zbir, razliku i proizvod.",
+    "difficulty": "easy"
+  },
+  "6": {
+    "description": "Stranice trougla iznose 6 cm, 8 cm i 10 cm. Spremi dužine u varijable, izračunaj i ispiši obim trougla.",
+    "difficulty": "easy"
+  },
+  "7": {
+    "description": "Dužina stola iznosi 125 cm. Izrazi tu dužinu u metrima i ispiši rezultat. Koristi tip podatka koji omogućava zapis decimalnih brojeva.",
+    "difficulty": "easy"
+  },
+  "8": {
+    "description": "Izmjerene temperature zraka su 8.5 °C, 12.0 °C i 10.5 °C. Izračunaj i ispiši njihovu aritmetičku sredinu.",
+    "difficulty": "easy"
+  },
+  "9": {
+    "description": "U dvije string varijable spremi „Bosna i Hercegovina“ i „Sarajevo“. Ispiši naziv države i glavnog grada odvojene crticom, koristeći vrijednosti varijabli.",
+    "difficulty": "easy"
+  },
+  "10": {
+    "description": "Postavi a = −12. Izračunaj i ispiši njemu suprotan broj.",
+    "difficulty": "easy"
+  },
+  "11": {
+    "description": "Postavi x = 14. Samo ako je broj veći od 10, ispiši „Broj je veći od 10“. Provjeri i za x = 8.",
+    "difficulty": "easy"
+  },
+  "12": {
+    "description": "Zadani su a = −6 i b = −6. Samo ako su brojevi jednaki, ispiši „Brojevi su jednaki“. Zatim postavi b = 4 i provjeri rezultat.",
+    "difficulty": "easy"
+  },
+  "13": {
+    "description": "Temperatura zraka iznosi −4 °C. Samo ako je niža od 0 °C, ispiši „Temperatura ispod nule“.",
+    "difficulty": "easy"
+  },
+  "14": {
+    "description": "Postavi n = 17. Odredi i ispiši da li je broj paran ili neparan. Provjeri rad programa i za n = 24.",
+    "difficulty": "easy"
+  },
+  "15": {
+    "description": "Dvije biljke visoke su 24 cm i 31 cm. Ispiši visinu više biljke. Pretpostavlja se da visine nisu jednake.",
+    "difficulty": "easy"
+  },
+  "16": {
+    "description": "Postavi x = −19. Pomoću grananja odredi apsolutnu vrijednost broja i ispiši je, bez korištenja gotove funkcije za apsolutnu vrijednost. Provjeri i za x = 6.",
+    "difficulty": "medium"
+  },
+  "17": {
+    "description": "Zadan je ugao od 125°. Odredi da li je ugao oštar, pravi ili tupi. Provjeri rad programa i za uglove od 40° i 90°.",
+    "difficulty": "medium"
+  },
+  "18": {
+    "description": "Dva unutrašnja ugla trougla iznose 35° i 55°. Izračunaj treći ugao, ispiši njegovu vrijednost i odredi da li je oštar, pravi ili tupi.",
+    "difficulty": "medium"
+  },
+  "19": {
+    "description": "Tijelo ima masu 270 g i zapreminu 100 cm³. Izračunaj i ispiši gustinu. Ako je gustina veća od gustine vode (1 g/cm³), ispiši „Veća gustina od vode“, a inače „Gustina nije veća od gustine vode“.",
+    "difficulty": "medium"
+  },
+  "20": {
+    "description": "Zadani su a = −2.5 i b = −1.8. Ispiši veći broj, a ako su jednaki, ispiši „Brojevi su jednaki“. Provjeri i za a = 3.2 i b = 3.2.",
+    "difficulty": "medium"
+  },
+  "21": {
+    "description": "Jedan predmet ima masu 0.75 kg, a drugi 680 g. Izrazi obje mase u gramima, ispiši ih i odredi koji je predmet teži ili da li su jednake mase.",
+    "difficulty": "medium"
+  },
+  "22": {
+    "description": "Postavi x = −4. Odredi nalazi li se tačka lijevo od koordinatnog početka, desno od njega ili u koordinatnom početku. Provjeri i za x = 0 i x = 6.",
+    "difficulty": "medium"
+  },
+  "23": {
+    "description": "Postavi n = 36. Ispiši da li je broj djeljiv i sa 2 i sa 3, samo sa 2, samo sa 3 ili ni sa jednim od ta dva broja. Provjeri i za n = 14, 15 i 17.",
+    "difficulty": "medium"
+  },
+  "24": {
+    "description": "Stranice valjanog trougla iznose 7 cm, 7 cm i 10 cm. Odredi je li trougao jednakostranični, jednakokraki (tačno dvije jednake stranice) ili raznostranični.",
+    "difficulty": "medium"
+  },
+  "25": {
+    "description": "Postavi mjesec = 4. Prema meteorološkoj podjeli, zima obuhvata 12, 1 i 2. mjesec, proljeće 3–5, ljeto 6–8, a jesen 9–11. Ispiši odgovarajuće godišnje doba. Pretpostavlja se da je broj mjeseca od 1 do 12.",
+    "difficulty": "medium"
+  },
+  "26": {
+    "description": "Zadani su razlomci −3/4 i −5/6. Spremi brojioce i imenioce u četiri varijable. Pomoću unakrsnog množenja odredi koji je razlomak veći ili jesu li jednaki. Ispiši odgovarajući razlomak ili poruku o jednakosti. Imenioci su pozitivni.",
+    "difficulty": "hard"
+  },
+  "27": {
+    "description": "Zadane su dužine a = 5 cm, b = 7 cm i c = 13 cm. Provjeri jesu li sve pozitivne i da li zbir svake dvije stranice premašuje treću. Ako trougao postoji, izračunaj i ispiši njegov obim, a inače ispiši „Trougao ne postoji“. Provjeri i za c = 8 cm.",
+    "difficulty": "hard"
+  },
+  "28": {
+    "description": "Zadane su koordinate tačke x = −3 i y = 5. Odredi u kojem se od četiri kvadranta nalazi tačka ili da li pripada x-osi, y-osi ili koordinatnom početku. Provjeri i za (2, −4), (0, 3) i (0, 0).",
+    "difficulty": "hard"
+  },
+  "29": {
+    "description": "Zadana je jednačina a · x + b = 0, pri čemu je a = 4 i b = −10. Ako je a različito od nule, izračunaj i ispiši rješenje. Ako je a = 0, odredi da li jednačina ima beskonačno mnogo rješenja ili nema rješenja. Provjeri i za a = 0 uz b = 0 i b = 5.",
+    "difficulty": "hard"
+  },
+  "30": {
+    "description": "Prvo tijelo ima masu 180 g i zapreminu 60 cm³, a drugo masu 0.5 kg i zapreminu 250 cm³. Izrazi mase u gramima, izračunaj i ispiši obje gustine, zatim odredi koje tijelo ima veću gustinu ili jesu li gustine jednake.",
+    "difficulty": "hard"
+  },
+  "31": {
+    "description": "Dva unutrašnja ugla trougla iznose 25° i 65°. Izračunaj treći ugao. Ako bilo koji ugao nije pozitivan, ispiši „Trougao ne postoji“. U suprotnom odredi da li je trougao oštrougli, pravougli ili tupougli i ispiši vrstu i sva tri ugla. Provjeri i za uglove 30° i 40°, te 100° i 90°.",
+    "difficulty": "hard"
+  }
+};
+
+function loadExercise() {
+  const selected = document.getElementById("exerciseSelector").value;
+  document.getElementById("exerciseDescription").textContent = exercises[selected].description;
+}
+loadExercise();
+</script>
+
+</body>
+</html>
+
